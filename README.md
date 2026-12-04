@@ -1,5 +1,7 @@
 # Ex04 Time Table
 ## Date: 01-12-2026
+## Name: Deeban B
+## Reg.Number: 26010493
 ## AIM
 To write a html webpage page to display your slot timetable.
 
