@@ -1,45 +1,49 @@
 # Ex04 Time Table
-## Date: 01-12-2026
-## Name: Deeban B
-## Reg.Number: 26010493
-## AIM
-To write a html webpage page to display your slot timetable.
+## Date: 06-12-2026
 
-## ALGORITHM
-### STEP 1
-Create a Django-admin Interface.
+## AIM:
+To develop a website to display your Semester timetable in the following format.
 
-### STEP 2
-Create a static folder and inert HTML code.
+## DESIGN STEPS:
 
-### STEP 3
-Create a simple table using ```<table>``` tag in html.
+### Step 1:
+Requirement collection.
 
-### STEP 4
-Add header row using ```<th>``` tag.
+### Step 2:
+Creating the layout using HTML and CSS.
 
-### STEP 5
-Add your timetable using ```<td>``` tag.
+### Step 3:
+Updating the sample content.
 
-### STEP 6
-Execute the program using runserver command.
+### Step 4:
+Choose the appropriate style and color scheme.
 
-## PROGRAM
-```
+### Step 5:
+Validate the layout in various browsers.
+
+### Step 6:
+Validate the HTML code.
+
+### Step 7:
+Publish the website in the given URL.
+
+## PROGRAM:
+
+```html
 <!DOCTYPE html>
-<html> 
+<html>
 <head>
     <title>Timetable</title>
-</head>            
+</head>
 <title>Google <div class="Timetable"></div></title>
-    <body> 
-     <center> 
+    <body>
+     <center>
      <img src="/logo.png" height="150" width="800">
      </center>
       <h3 align="center">  SLOT TIME TABLE - STUDENT NAME ( ROLL NO. ) </h3>
         <table align="center" border="5" cellpadding="6" cellspacing="2" bgcolor="cyan">
         <tr>
-          <th bgcolor="yellow">Day</th>    
+          <th bgcolor="yellow">Day</th>
           <th bgcolor="yellow">8-10</th>
           <th bgcolor="yellow">10-12</th>
           <th bgcolor="yellow">12-1</th>
@@ -60,14 +64,14 @@ Execute the program using runserver command.
             <td>STATISTICS</td>
             <td>ENGLISH   </td>
             <td>FREE SLOT </td>
-         </tr> 
+         </tr>
          <tr>
             <th bgcolor="yellow">WEDNESDAY </th>
             <td>FREE SLOT </td>
             <td>FREE SLOT </td>
             <td>MENTOR    </td>
             <td>FREE SLOT </td>
-         </tr> 
+         </tr>
          <tr>
             <th bgcolor="yellow">THURSDAY  </th>
             <td>MACHINE   </td>
@@ -90,10 +94,10 @@ Execute the program using runserver command.
             <td>WEB  APP  </td>
          </tr>
         </table>
-        <br> 
+        <br>
         <table border="5" cellpadding="7" cellspacing="2" align="center">
          <tr>
-           <th><h4>S.NO</h4></th>    
+           <th><h4>S.NO</h4></th>
            <th><h4>SUBJECT CODE </h4></th>
            <th><h4>SUBJECT NAME </h4></th>
          </tr>
@@ -106,12 +110,12 @@ Execute the program using runserver command.
              <th>2.</th>
              <td>4V1-2</td>
              <td>COMMUNICATION ENGLISH  </td>
-          </tr> 
+          </tr>
           <tr>
              <th>3.</th>
              <td>4I3-1</td>
              <td>INTRODUCTION TO MACHINE LEARNING  </td>
-          </tr> 
+          </tr>
           <tr>
              <th>4.</th>
              <td>4L1-1</td>
@@ -127,16 +131,14 @@ Execute the program using runserver command.
              <td>6J1-1</td>
              <td>FUNDAMENDALS OF WEB APPLICATION DEVELOPMENT   </td>
           </tr>
-         </table>   
+         </table>
     </body>
 </html>
-
 ```
 
-## OUTPUT
-<img width="1462" height="1012" alt="image" src="https://github.com/user-attachments/assets/61c70d53-b126-451e-afdb-e1a5b96be140" />
+## OUTPUT:
 
+![Slot timetable output](screenshots/slot-timetable-output.png)
 
-
-## RESULT
+## RESULT:
 The program for creating slot timetable using basic HTML tags is executed successfully.
