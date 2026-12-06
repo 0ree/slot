@@ -138,7 +138,8 @@ Publish the website in the given URL.
 
 ## OUTPUT:
 
-![Slot timetable output](screenshots/slot-timetable-output.png)
+<img width="676" height="710" alt="image" src="https://github.com/user-attachments/assets/1004b5a5-9532-49ca-a328-b854830c4dc7" />
+
 
 ## RESULT:
 The program for creating slot timetable using basic HTML tags is executed successfully.
